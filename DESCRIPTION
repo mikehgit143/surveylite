@@ -1,0 +1,9 @@
+Package: surveylite
+Title: Simple Tools for Survey Ratings
+Version: 0.0.1
+Authors@R: person("Michael", "Holstein", email = "mholstein@usf.edu", role = c("aut", "cre"))
+Description: Functions for summarizing and plotting survey rating data.
+License: MIT
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 4.1.0)

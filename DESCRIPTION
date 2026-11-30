@@ -1,9 +1,12 @@
 Package: surveylite
-Title: Simple Tools for Survey Ratings
-Version: 0.0.1
+Title: Lightweight Tools for Survey Rating Scales
+Version: 0.1.0
 Authors@R: person("Michael", "Holstein", email = "mholstein@usf.edu", role = c("aut", "cre"))
-Description: Functions for summarizing and plotting survey rating data.
-License: MIT
+Description: Functions for summarizing and comparing survey rating scales. Includes an S3 class for rating data.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
 Depends: R (>= 4.1.0)
+Imports: stats
+Suggests: testthat (>= 3.0.0)

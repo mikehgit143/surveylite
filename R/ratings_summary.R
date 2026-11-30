@@ -1,0 +1,13 @@
+#' Summarize numeric survey ratings
+#'
+#' @param ratings Numeric vector of survey responses
+#' @return A named list with mean, median, and count
+#' @export
+summarize_ratings <- function(ratings) {
+  ratings <- ratings[!is.na(ratings)]
+  list(
+    mean = mean(ratings),
+    median = median(ratings),
+    n = length(ratings)
+  )
+}

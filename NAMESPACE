@@ -1,1 +1,4 @@
 export(summarize_ratings)
+export(survey_ratings)
+S3method(print, survey_ratings)
+S3method(summary, survey_ratings)

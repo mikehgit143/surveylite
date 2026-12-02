@@ -1,6 +1,6 @@
 # surveylite
 
-Lightweight tools for summarizing and comparing survey rating scales.
+A small R package for summarizing survey ratings on a 1 to 5 scale. It is meant for class evaluations or short feedback forms when you just want the average, how many people answered, what share of the ratings were high, and a simple side-by-side comparison of two groups. It drops missing values and keeps the functions short so they are easy to read.
 
 ## Installation
 

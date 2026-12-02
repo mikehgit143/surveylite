@@ -2,6 +2,9 @@
 
 S3method(print,survey_ratings)
 S3method(summary,survey_ratings)
+export(compare_ratings)
+export(high_ratings)
+export(percent_high)
 export(summarize_ratings)
 export(survey_ratings)
 importFrom(stats,median)

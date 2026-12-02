@@ -5,8 +5,8 @@ A small R package for summarizing survey ratings on a 1 to 5 scale. It is meant 
 ## Installation
 
 ```r
-# install.packages("remotes")
-remotes::install_github("mikehgit143/surveylite")
+# install.packages("devtools")
+devtools::install_github("mikehgit143/surveylite")
 ```
 
 ## Functions

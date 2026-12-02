@@ -35,3 +35,6 @@ compare_ratings(q1, q2, "Q1", "Q2")
 
 [Link to my blog post] https://www.blogger.com/blog/posts/7435067651479395707?hl=en&tab=jj
 
+## AI use statement
+
+I used AI tools for the example data, help troubleshooting a long error (NAMESPACE and missing functions), and reviewing GitHub Copilot suggestions after commits.

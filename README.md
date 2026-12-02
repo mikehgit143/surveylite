@@ -12,7 +12,7 @@ remotes::install_github("mikehgit143/surveylite")
 ## Functions
 
 - `survey_ratings()` creates a `survey_ratings` object, with `print()` and `summary()` methods.
-- `summarize_ratings()` gives the count, mean, median, and spread of a set of ratings.
+- `summarize_ratings()` gives the count, mean, and median of a set of ratings.
 - `high_ratings()` keeps only the ratings at or above a cutoff.
 - `percent_high()` gives the percent of ratings at or above a cutoff.
 - `compare_ratings()` puts two sets of ratings side by side.
@@ -33,7 +33,7 @@ compare_ratings(q1, q2, "Q1", "Q2")
 
 ## Blog post
 
-[https://www.blogger.com/blog/posts/7435067651479395707?hl=en&tab=jj](https://rprogrammingjournalmichaelholstein.blogspot.com/2026/12/surveylite-small-r-package-for.html)
+[surveylite: a small R package for summarizing survey ratings](https://rprogrammingjournalmichaelholstein.blogspot.com/2026/12/surveylite-small-r-package-for.html)
 
 ## AI use statement
 

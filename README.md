@@ -33,7 +33,7 @@ compare_ratings(q1, q2, "Q1", "Q2")
 
 ## Blog post
 
-[Link to my blog post] https://www.blogger.com/blog/posts/7435067651479395707?hl=en&tab=jj
+[Link to my blog post] [https://www.blogger.com/blog/posts/7435067651479395707?hl=en&tab=jj](https://rprogrammingjournalmichaelholstein.blogspot.com/2026/12/surveylite-small-r-package-for.html)
 
 ## AI use statement
 

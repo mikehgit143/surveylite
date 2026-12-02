@@ -15,3 +15,6 @@ A named list with mean, median, and count
 \description{
 Summarize numeric survey ratings
 }
+\examples{
+summarize_ratings(c(2, 4, 5, 3, NA, 5))
+}
